@@ -10,51 +10,25 @@
     />
     <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml" />
     <meta property="og:title" content="Primefy — Streetwear design demo" />
-    <script>
-      document.documentElement.className = "js";
-    </script>
+
     <meta name="robots" content="noindex,nofollow" />
-    <script defer src="./preview.js"></script>
-    <style>
-      @font-face {
-        font-family: Inter;
-        src: url("./assets/inter.woff2") format("woff2");
-        font-weight: 100 900;
-        font-display: swap;
-      }
-      @font-face {
-        font-family: Barlow;
-        src: url("./assets/barlow.woff2") format("woff2");
-        font-style: italic;
-        font-weight: 800;
-        font-display: swap;
-      }
-    </style>
-    <link rel="stylesheet" href="./assets/store.css" />
-    <script src="./assets/store.js" defer></script>
+
+    <link rel="stylesheet" href="./style.css" />
+
+    <script src="./script.js" defer></script>
   </head>
-  <body data-cart="./index.html?page=bag" data-collection="./index.html?page=all" data-currency="PHP">
+  <body data-currency="PHP">
     <a class="skip" href="#main">Skip to content</a>
 
     <div class="notice showcase pad">
       <span>Design demo <span aria-hidden="true">/</span> No orders or payments</span>
     </div>
+
     <!-- Navigation -->
     <header class="header pad">
       <button type="button" class="mobile-toggle round" aria-label="Open menu" data-open="menu">
-        <svg
-          class="icon"
-          width="24"
-          height="24"
-          aria-hidden="true"
-          viewBox="0 0 24 24"
-          fill="none"
-          stroke="currentColor"
-          stroke-width="1.65"
-          stroke-linecap="round"
-          stroke-linejoin="round"
-        >
-          <path d="M2 5h20M2 12h20M2 19h20" />
+        <svg class="icon" width="24" height="24" aria-hidden="true" viewBox="0 0 24 24">
+          <path d="M2 5h20M2 12h20M2 19h20"></path>
         </svg>
       </button>
       <a class="brand" href="./index.html" aria-label="Primefy home"
@@ -63,28 +37,27 @@
           role="img"
           aria-label="Primefy"
           viewBox="0 0 388 91"
-          fill="currentColor"
           xmlns="http://www.w3.org/2000/svg"
         >
           <g transform="translate(46 0) skewX(-28)" fill-rule="evenodd">
             <path
               d="M-13 16 0 4Q28 1 66 3Q84 3 84 16V31Q84 46 68 47L37 50V75L9 85V13ZM37 12V40L51 38Q57 37 57 32V16Q57 11 51 11Z"
-            />
-            <path d="M86 27 105 24V29Q117 22 127 25V40H113V34L106 36V62L86 64Z" />
-            <path d="M131 25H151V62H131ZM131 10H151V21H131Z" />
+            ></path>
+            <path d="M86 27 105 24V29Q117 22 127 25V40H113V34L106 36V62L86 64Z"></path>
+            <path d="M131 25H151V62H131ZM131 10H151V21H131Z"></path>
             <path
               d="M156 25H175V28Q192 20 200 28Q232 18 232 32V62H212V35Q212 32 205 35V62H184V35Q184 32 177 35V62H156Z"
               transform="translate(23 0) scale(.85 1)"
-            />
+            ></path>
             <path
               d="M223 35Q223 25 236 25H255Q266 25 266 33V47H240V52Q240 55 244 55Q249 55 249 50H266Q266 62 254 62H233Q223 62 223 53ZM240 41H249V35Q249 32 245 32Q240 32 240 35Z"
-            />
+            ></path>
             <path
               d="M268 34V25H274V22Q274 10 288 10H308V18H299Q293 18 293 25H303V34H293V60Q293 74 281 74Q141 72 50 86Q76 66 262 66Q274 66 274 60V34Z"
-            />
+            ></path>
             <path
               d="M306 25H324V50Q324 55 332 51V25H351V68Q351 82 338 82H310L301 74H327Q332 74 332 69V60Q306 67 306 54Z"
-            />
+            ></path>
           </g>
         </svg>
       </a>
@@ -96,59 +69,28 @@
         <a href="./index.html?page=all/accessories">Accessories</a>
       </nav>
       <div class="utilities">
-        <a class="round" href="./index.html" aria-label="Search" data-open="search"
-          ><svg
-            class="icon"
-            width="24"
-            height="24"
-            aria-hidden="true"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="1.65"
-            stroke-linecap="round"
-            stroke-linejoin="round"
-          >
-            <circle cx="10.6" cy="10.6" r="7.7" />
-            <path d="m16.5 16.5 5 5" />
+        <a class="round" href="./index.html?page=search" aria-label="Search" data-open="search"
+          ><svg class="icon" width="24" height="24" aria-hidden="true" viewBox="0 0 24 24">
+            <circle cx="10.6" cy="10.6" r="7.7"></circle>
+            <path d="m16.5 16.5 5 5"></path>
           </svg>
         </a>
 
         <button class="round saved-toggle js-only" type="button" data-open="saved" aria-label="Wishlist">
-          <svg
-            class="icon"
-            width="24"
-            height="24"
-            aria-hidden="true"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="1.65"
-            stroke-linecap="round"
-            stroke-linejoin="round"
-          >
-            <path d="M12 21 3.6 12.4C-2.6 5.5 6.5-1.3 12 5.8c5.5-7.1 14.6-.3 8.4 6.6Z" />
+          <svg class="icon" width="24" height="24" aria-hidden="true" viewBox="0 0 24 24">
+            <path d="M12 21 3.6 12.4C-2.6 5.5 6.5-1.3 12 5.8c5.5-7.1 14.6-.3 8.4 6.6Z"></path>
           </svg>
         </button>
         <a href="./index.html?page=bag" data-open="bag" class="round bag-toggle" aria-label="Shopping bag"
-          ><svg
-            class="icon"
-            width="24"
-            height="24"
-            aria-hidden="true"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="1.65"
-            stroke-linecap="round"
-            stroke-linejoin="round"
-          >
-            <path d="M4 7.5h16l1.2 14H2.8zM8.4 9V6a3.6 3.6 0 1 1 7.2 0v3" />
+          ><svg class="icon" width="24" height="24" aria-hidden="true" viewBox="0 0 24 24">
+            <path d="M4 7.5h16l1.2 14H2.8zM8.4 9V6a3.6 3.6 0 1 1 7.2 0v3"></path>
           </svg>
           <span data-count>0</span></a
         >
       </div>
     </header>
+
+    <!-- Mobile menu -->
     <dialog id="menu" class="drawer left" aria-label="Main menu">
       <div class="drawer-head">
         <svg
@@ -156,44 +98,32 @@
           role="img"
           aria-label="Primefy"
           viewBox="0 0 388 91"
-          fill="currentColor"
           xmlns="http://www.w3.org/2000/svg"
         >
           <g transform="translate(46 0) skewX(-28)" fill-rule="evenodd">
             <path
               d="M-13 16 0 4Q28 1 66 3Q84 3 84 16V31Q84 46 68 47L37 50V75L9 85V13ZM37 12V40L51 38Q57 37 57 32V16Q57 11 51 11Z"
-            />
-            <path d="M86 27 105 24V29Q117 22 127 25V40H113V34L106 36V62L86 64Z" />
-            <path d="M131 25H151V62H131ZM131 10H151V21H131Z" />
+            ></path>
+            <path d="M86 27 105 24V29Q117 22 127 25V40H113V34L106 36V62L86 64Z"></path>
+            <path d="M131 25H151V62H131ZM131 10H151V21H131Z"></path>
             <path
               d="M156 25H175V28Q192 20 200 28Q232 18 232 32V62H212V35Q212 32 205 35V62H184V35Q184 32 177 35V62H156Z"
               transform="translate(23 0) scale(.85 1)"
-            />
+            ></path>
             <path
               d="M223 35Q223 25 236 25H255Q266 25 266 33V47H240V52Q240 55 244 55Q249 55 249 50H266Q266 62 254 62H233Q223 62 223 53ZM240 41H249V35Q249 32 245 32Q240 32 240 35Z"
-            />
+            ></path>
             <path
               d="M268 34V25H274V22Q274 10 288 10H308V18H299Q293 18 293 25H303V34H293V60Q293 74 281 74Q141 72 50 86Q76 66 262 66Q274 66 274 60V34Z"
-            />
+            ></path>
             <path
               d="M306 25H324V50Q324 55 332 51V25H351V68Q351 82 338 82H310L301 74H327Q332 74 332 69V60Q306 67 306 54Z"
-            />
+            ></path>
           </g>
         </svg>
         <button type="button" class="round" data-close aria-label="Close">
-          <svg
-            class="icon"
-            width="24"
-            height="24"
-            aria-hidden="true"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="1.65"
-            stroke-linecap="round"
-            stroke-linejoin="round"
-          >
-            <path d="m5 5 14 14M19 5 5 19" />
+          <svg class="icon" width="24" height="24" aria-hidden="true" viewBox="0 0 24 24">
+            <path d="m5 5 14 14M19 5 5 19"></path>
           </svg>
         </button>
       </div>
@@ -206,7 +136,9 @@
       </nav>
     </dialog>
 
+    <!-- Home page -->
     <main id="main">
+      <noscript><p class="notice">Enable JavaScript to browse the collection and use the bag.</p></noscript>
       <section class="campaign" aria-label="Off Duty">
         <picture>
           <source media="(max-width: 640px)" srcset="./assets/rooftop-mobile.jpg" />
@@ -226,19 +158,8 @@
         </div>
 
         <button type="button" class="look-trigger js-only" data-open="look-campaign">
-          <svg
-            class="icon"
-            width="24"
-            height="24"
-            aria-hidden="true"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="1.65"
-            stroke-linecap="round"
-            stroke-linejoin="round"
-          >
-            <path d="M4 7.5h16l1.2 14H2.8zM8.4 9V6a3.6 3.6 0 1 1 7.2 0v3" />
+          <svg class="icon" width="24" height="24" aria-hidden="true" viewBox="0 0 24 24">
+            <path d="M4 7.5h16l1.2 14H2.8zM8.4 9V6a3.6 3.6 0 1 1 7.2 0v3"></path>
           </svg>
           Shop the look
         </button>
@@ -246,280 +167,25 @@
           <div class="drawer-head">
             <h2>Shop the look</h2>
             <button type="button" class="round" data-close aria-label="Close">
-              <svg
-                class="icon"
-                width="24"
-                height="24"
-                aria-hidden="true"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.65"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              >
-                <path d="m5 5 14 14M19 5 5 19" />
+              <svg class="icon" width="24" height="24" aria-hidden="true" viewBox="0 0 24 24">
+                <path d="m5 5 14 14M19 5 5 19"></path>
               </svg>
             </button>
           </div>
-          <div class="grid pair">
-            <article class="card" data-product="primefy-speed-tee">
-              <a href="./index.html?page=primefy-speed-tee" class="card-link">
-                <div class="card-image">
-                  <img
-                    src="./assets/style-0.jpg"
-                    alt="Speed Logo Tee"
-                    width="700"
-                    height="700"
-                    loading="lazy"
-                  />
-                </div>
-                <h3>Speed Logo Tee</h3>
-                <div class="price">₱890</div>
-              </a>
-              <button
-                type="button"
-                class="round wish js-only"
-                aria-label="Save Speed Logo Tee"
-                aria-pressed="false"
-                data-wish="primefy-speed-tee"
-                data-title="Speed Logo Tee"
-                data-image="./assets/style-0.jpg"
-                data-url="./index.html?page=primefy-speed-tee"
-                data-price="89000"
-              >
-                <svg
-                  class="icon"
-                  width="24"
-                  height="24"
-                  aria-hidden="true"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="1.65"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                >
-                  <path d="M12 21 3.6 12.4C-2.6 5.5 6.5-1.3 12 5.8c5.5-7.1 14.6-.3 8.4 6.6Z" />
-                </svg>
-              </button>
-            </article>
-
-            <article class="card" data-product="primefy-studio-tee">
-              <a href="./index.html?page=primefy-studio-tee" class="card-link">
-                <div class="card-image">
-                  <img
-                    src="./assets/style-4.jpg"
-                    alt="Studio Box Tee"
-                    width="700"
-                    height="700"
-                    loading="lazy"
-                  />
-                </div>
-                <h3>Studio Box Tee</h3>
-                <div class="price">₱790</div>
-              </a>
-              <button
-                type="button"
-                class="round wish js-only"
-                aria-label="Save Studio Box Tee"
-                aria-pressed="false"
-                data-wish="primefy-studio-tee"
-                data-title="Studio Box Tee"
-                data-image="./assets/style-4.jpg"
-                data-url="./index.html?page=primefy-studio-tee"
-                data-price="79000"
-              >
-                <svg
-                  class="icon"
-                  width="24"
-                  height="24"
-                  aria-hidden="true"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="1.65"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                >
-                  <path d="M12 21 3.6 12.4C-2.6 5.5 6.5-1.3 12 5.8c5.5-7.1 14.6-.3 8.4 6.6Z" />
-                </svg>
-              </button>
-            </article>
-          </div>
+          <div class="grid pair" data-picks="primefy-speed-tee primefy-studio-tee"></div>
         </dialog>
       </section>
 
+      <!-- New arrivals -->
       <section class="rack pad" id="new-arrivals">
         <div class="between section-title">
           <h2>New Arrivals</h2>
           <a class="under" href="./index.html?page=all">View all</a>
         </div>
-        <div class="grid">
-          <article class="card" data-product="primefy-speed-tee">
-            <a href="./index.html?page=primefy-speed-tee" class="card-link">
-              <div class="card-image">
-                <img
-                  src="./assets/style-0.jpg"
-                  alt="Speed Logo Tee"
-                  width="700"
-                  height="700"
-                  loading="lazy"
-                />
-              </div>
-              <h3>Speed Logo Tee</h3>
-              <div class="price">₱890</div>
-            </a>
-            <button
-              type="button"
-              class="round wish js-only"
-              aria-label="Save Speed Logo Tee"
-              aria-pressed="false"
-              data-wish="primefy-speed-tee"
-              data-title="Speed Logo Tee"
-              data-image="./assets/style-0.jpg"
-              data-url="./index.html?page=primefy-speed-tee"
-              data-price="89000"
-            >
-              <svg
-                class="icon"
-                width="24"
-                height="24"
-                aria-hidden="true"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.65"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              >
-                <path d="M12 21 3.6 12.4C-2.6 5.5 6.5-1.3 12 5.8c5.5-7.1 14.6-.3 8.4 6.6Z" />
-              </svg>
-            </button>
-          </article>
-
-          <article class="card" data-product="primefy-campus-zip">
-            <a href="./index.html?page=primefy-campus-zip" class="card-link">
-              <div class="card-image">
-                <img
-                  src="./assets/style-1.jpg"
-                  alt="Campus Zip Hoodie"
-                  width="700"
-                  height="700"
-                  loading="lazy"
-                />
-              </div>
-              <h3>Campus Zip Hoodie</h3>
-              <div class="price">₱1,890</div>
-            </a>
-            <button
-              type="button"
-              class="round wish js-only"
-              aria-label="Save Campus Zip Hoodie"
-              aria-pressed="false"
-              data-wish="primefy-campus-zip"
-              data-title="Campus Zip Hoodie"
-              data-image="./assets/style-1.jpg"
-              data-url="./index.html?page=primefy-campus-zip"
-              data-price="189000"
-            >
-              <svg
-                class="icon"
-                width="24"
-                height="24"
-                aria-hidden="true"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.65"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              >
-                <path d="M12 21 3.6 12.4C-2.6 5.5 6.5-1.3 12 5.8c5.5-7.1 14.6-.3 8.4 6.6Z" />
-              </svg>
-            </button>
-          </article>
-
-          <article class="card" data-product="primefy-field-shorts">
-            <a href="./index.html?page=primefy-field-shorts" class="card-link">
-              <div class="card-image">
-                <img
-                  src="./assets/style-2.jpg"
-                  alt="Field Cargo Shorts"
-                  width="700"
-                  height="700"
-                  loading="lazy"
-                />
-              </div>
-              <h3>Field Cargo Shorts</h3>
-              <div class="price">₱1,390</div>
-            </a>
-            <button
-              type="button"
-              class="round wish js-only"
-              aria-label="Save Field Cargo Shorts"
-              aria-pressed="false"
-              data-wish="primefy-field-shorts"
-              data-title="Field Cargo Shorts"
-              data-image="./assets/style-2.jpg"
-              data-url="./index.html?page=primefy-field-shorts"
-              data-price="139000"
-            >
-              <svg
-                class="icon"
-                width="24"
-                height="24"
-                aria-hidden="true"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.65"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              >
-                <path d="M12 21 3.6 12.4C-2.6 5.5 6.5-1.3 12 5.8c5.5-7.1 14.6-.3 8.4 6.6Z" />
-              </svg>
-            </button>
-          </article>
-
-          <article class="card" data-product="primefy-club-cap">
-            <a href="./index.html?page=primefy-club-cap" class="card-link">
-              <div class="card-image">
-                <img src="./assets/style-3.jpg" alt="Club Cap" width="700" height="700" loading="lazy" />
-              </div>
-              <h3>Club Cap</h3>
-              <div class="price">₱690</div>
-            </a>
-            <button
-              type="button"
-              class="round wish js-only"
-              aria-label="Save Club Cap"
-              aria-pressed="false"
-              data-wish="primefy-club-cap"
-              data-title="Club Cap"
-              data-image="./assets/style-3.jpg"
-              data-url="./index.html?page=primefy-club-cap"
-              data-price="69000"
-            >
-              <svg
-                class="icon"
-                width="24"
-                height="24"
-                aria-hidden="true"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.65"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              >
-                <path d="M12 21 3.6 12.4C-2.6 5.5 6.5-1.3 12 5.8c5.5-7.1 14.6-.3 8.4 6.6Z" />
-              </svg>
-            </button>
-          </article>
-        </div>
+        <div class="grid" data-arrivals="4"></div>
       </section>
 
+      <!-- Category links -->
       <section class="edits pad grid pair" aria-label="Shop by category">
         <a class="edit" href="./index.html?page=all/tops">
           <img src="./assets/edit-0.jpg" alt="" width="887" height="887" loading="lazy" />
@@ -534,6 +200,8 @@
         </a>
       </section>
     </main>
+
+    <!-- Footer -->
     <footer class="footer pad">
       <div class="foot-grid">
         <div>
@@ -543,28 +211,27 @@
               role="img"
               aria-label="Primefy"
               viewBox="0 0 388 91"
-              fill="currentColor"
               xmlns="http://www.w3.org/2000/svg"
             >
               <g transform="translate(46 0) skewX(-28)" fill-rule="evenodd">
                 <path
                   d="M-13 16 0 4Q28 1 66 3Q84 3 84 16V31Q84 46 68 47L37 50V75L9 85V13ZM37 12V40L51 38Q57 37 57 32V16Q57 11 51 11Z"
-                />
-                <path d="M86 27 105 24V29Q117 22 127 25V40H113V34L106 36V62L86 64Z" />
-                <path d="M131 25H151V62H131ZM131 10H151V21H131Z" />
+                ></path>
+                <path d="M86 27 105 24V29Q117 22 127 25V40H113V34L106 36V62L86 64Z"></path>
+                <path d="M131 25H151V62H131ZM131 10H151V21H131Z"></path>
                 <path
                   d="M156 25H175V28Q192 20 200 28Q232 18 232 32V62H212V35Q212 32 205 35V62H184V35Q184 32 177 35V62H156Z"
                   transform="translate(23 0) scale(.85 1)"
-                />
+                ></path>
                 <path
                   d="M223 35Q223 25 236 25H255Q266 25 266 33V47H240V52Q240 55 244 55Q249 55 249 50H266Q266 62 254 62H233Q223 62 223 53ZM240 41H249V35Q249 32 245 32Q240 32 240 35Z"
-                />
+                ></path>
                 <path
                   d="M268 34V25H274V22Q274 10 288 10H308V18H299Q293 18 293 25H303V34H293V60Q293 74 281 74Q141 72 50 86Q76 66 262 66Q274 66 274 60V34Z"
-                />
+                ></path>
                 <path
                   d="M306 25H324V50Q324 55 332 51V25H351V68Q351 82 338 82H310L301 74H327Q332 74 332 69V60Q306 67 306 54Z"
-                />
+                ></path>
               </g>
             </svg>
           </a>
@@ -591,23 +258,13 @@
       <div class="foot-end between"><span>© 2026 Primefy</span><span>Design demo · PHP</span></div>
     </footer>
 
+    <!-- Search drawer -->
     <dialog class="drawer" id="search" aria-labelledby="search-title">
       <div class="drawer-head">
         <h2 id="search-title">Search</h2>
         <button type="button" class="round" data-close aria-label="Close">
-          <svg
-            class="icon"
-            width="24"
-            height="24"
-            aria-hidden="true"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="1.65"
-            stroke-linecap="round"
-            stroke-linejoin="round"
-          >
-            <path d="m5 5 14 14M19 5 5 19" />
+          <svg class="icon" width="24" height="24" aria-hidden="true" viewBox="0 0 24 24">
+            <path d="m5 5 14 14M19 5 5 19"></path>
           </svg>
         </button>
       </div>
@@ -623,20 +280,9 @@
           required
         />
         <button type="submit" class="round" aria-label="Submit search">
-          <svg
-            class="icon"
-            width="24"
-            height="24"
-            aria-hidden="true"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="1.65"
-            stroke-linecap="round"
-            stroke-linejoin="round"
-          >
-            <circle cx="10.6" cy="10.6" r="7.7" />
-            <path d="m16.5 16.5 5 5" />
+          <svg class="icon" width="24" height="24" aria-hidden="true" viewBox="0 0 24 24">
+            <circle cx="10.6" cy="10.6" r="7.7"></circle>
+            <path d="m16.5 16.5 5 5"></path>
           </svg>
         </button>
       </form>
@@ -653,50 +299,32 @@
         </nav>
       </div>
     </dialog>
+
+    <!-- Wishlist drawer -->
     <dialog class="drawer" id="saved" aria-labelledby="saved-title">
       <div class="drawer-head">
         <h2 id="saved-title">Wishlist</h2>
         <button type="button" class="round" data-close aria-label="Close">
-          <svg
-            class="icon"
-            width="24"
-            height="24"
-            aria-hidden="true"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="1.65"
-            stroke-linecap="round"
-            stroke-linejoin="round"
-          >
-            <path d="m5 5 14 14M19 5 5 19" />
+          <svg class="icon" width="24" height="24" aria-hidden="true" viewBox="0 0 24 24">
+            <path d="m5 5 14 14M19 5 5 19"></path>
           </svg>
         </button>
       </div>
       <div data-wishes></div>
     </dialog>
+
+    <!-- Bag drawer -->
     <dialog class="drawer bag" id="bag" aria-labelledby="bag-title">
       <div class="drawer-head">
         <h2 id="bag-title">Shopping bag (<span data-count></span>)</h2>
         <button type="button" class="round" data-close aria-label="Close">
-          <svg
-            class="icon"
-            width="24"
-            height="24"
-            aria-hidden="true"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="1.65"
-            stroke-linecap="round"
-            stroke-linejoin="round"
-          >
-            <path d="m5 5 14 14M19 5 5 19" />
+          <svg class="icon" width="24" height="24" aria-hidden="true" viewBox="0 0 24 24">
+            <path d="m5 5 14 14M19 5 5 19"></path>
           </svg>
         </button>
       </div>
       <div data-bag-items aria-live="polite"></div>
-      <div class="bag-total" data-bag-total hidden>
+      <div class="bag-total" data-bag-total hidden="">
         <div class="between"><strong>Subtotal</strong><strong data-subtotal></strong></div>
         <p>Sample prices only. This demo doesn’t take orders or payments.</p>
         <a class="btn block" href="./index.html?page=bag">Review demo bag</a>
@@ -704,12 +332,13 @@
       </div>
     </dialog>
 
-    <!-- Product grids, bag, search, and product detail templates -->
-    <template data-page="all"
-      ><section class="page pad catalog">
+    <!-- Catalog and category pages -->
+    <template data-page="all">
+      <section class="page pad catalog">
         <div class="between section-title">
-          <h1>Shop All</h1>
+          <h1></h1>
           <form method="get" action="./index.html" class="sort-form">
+            <input type="hidden" name="page" />
             <label class="sort">
               <select name="sort_by" aria-label="Sort products">
                 <option value="featured" selected>Featured</option>
@@ -717,353 +346,20 @@
                 <option value="price-descending">Price, high to low</option>
                 <option value="title-ascending">Name, A to Z</option>
                 <option value="title-descending">Name, Z to A</option></select
-              ><svg
-                class="icon"
-                width="24"
-                height="24"
-                aria-hidden="true"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.65"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              >
-                <path d="m6 9 6 6 6-6" />
+              ><svg class="icon" width="24" height="24" aria-hidden="true" viewBox="0 0 24 24">
+                <path d="m6 9 6 6 6-6"></path>
               </svg>
             </label>
-            <noscript><button>Sort</button></noscript>
           </form>
         </div>
 
-        <div class="grid">
-          <article class="card" data-product="primefy-speed-tee">
-            <a href="./index.html?page=primefy-speed-tee" class="card-link">
-              <div class="card-image">
-                <img
-                  src="./assets/style-0.jpg"
-                  alt="Speed Logo Tee"
-                  width="700"
-                  height="700"
-                  loading="lazy"
-                />
-              </div>
-              <h3>Speed Logo Tee</h3>
-              <div class="price">₱890</div>
-            </a>
-            <button
-              type="button"
-              class="round wish js-only"
-              aria-label="Save Speed Logo Tee"
-              aria-pressed="false"
-              data-wish="primefy-speed-tee"
-              data-title="Speed Logo Tee"
-              data-image="./assets/style-0.jpg"
-              data-url="./index.html?page=primefy-speed-tee"
-              data-price="89000"
-            >
-              <svg
-                class="icon"
-                width="24"
-                height="24"
-                aria-hidden="true"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.65"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              >
-                <path d="M12 21 3.6 12.4C-2.6 5.5 6.5-1.3 12 5.8c5.5-7.1 14.6-.3 8.4 6.6Z" />
-              </svg>
-            </button>
-          </article>
-          <article class="card" data-product="primefy-campus-zip">
-            <a href="./index.html?page=primefy-campus-zip" class="card-link">
-              <div class="card-image">
-                <img
-                  src="./assets/style-1.jpg"
-                  alt="Campus Zip Hoodie"
-                  width="700"
-                  height="700"
-                  loading="lazy"
-                />
-              </div>
-              <h3>Campus Zip Hoodie</h3>
-              <div class="price">₱1,890</div>
-            </a>
-            <button
-              type="button"
-              class="round wish js-only"
-              aria-label="Save Campus Zip Hoodie"
-              aria-pressed="false"
-              data-wish="primefy-campus-zip"
-              data-title="Campus Zip Hoodie"
-              data-image="./assets/style-1.jpg"
-              data-url="./index.html?page=primefy-campus-zip"
-              data-price="189000"
-            >
-              <svg
-                class="icon"
-                width="24"
-                height="24"
-                aria-hidden="true"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.65"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              >
-                <path d="M12 21 3.6 12.4C-2.6 5.5 6.5-1.3 12 5.8c5.5-7.1 14.6-.3 8.4 6.6Z" />
-              </svg>
-            </button>
-          </article>
-          <article class="card" data-product="primefy-field-shorts">
-            <a href="./index.html?page=primefy-field-shorts" class="card-link">
-              <div class="card-image">
-                <img
-                  src="./assets/style-2.jpg"
-                  alt="Field Cargo Shorts"
-                  width="700"
-                  height="700"
-                  loading="lazy"
-                />
-              </div>
-              <h3>Field Cargo Shorts</h3>
-              <div class="price">₱1,390</div>
-            </a>
-            <button
-              type="button"
-              class="round wish js-only"
-              aria-label="Save Field Cargo Shorts"
-              aria-pressed="false"
-              data-wish="primefy-field-shorts"
-              data-title="Field Cargo Shorts"
-              data-image="./assets/style-2.jpg"
-              data-url="./index.html?page=primefy-field-shorts"
-              data-price="139000"
-            >
-              <svg
-                class="icon"
-                width="24"
-                height="24"
-                aria-hidden="true"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.65"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              >
-                <path d="M12 21 3.6 12.4C-2.6 5.5 6.5-1.3 12 5.8c5.5-7.1 14.6-.3 8.4 6.6Z" />
-              </svg>
-            </button>
-          </article>
-          <article class="card" data-product="primefy-club-cap">
-            <a href="./index.html?page=primefy-club-cap" class="card-link">
-              <div class="card-image">
-                <img src="./assets/style-3.jpg" alt="Club Cap" width="700" height="700" loading="lazy" />
-              </div>
-              <h3>Club Cap</h3>
-              <div class="price">₱690</div>
-            </a>
-            <button
-              type="button"
-              class="round wish js-only"
-              aria-label="Save Club Cap"
-              aria-pressed="false"
-              data-wish="primefy-club-cap"
-              data-title="Club Cap"
-              data-image="./assets/style-3.jpg"
-              data-url="./index.html?page=primefy-club-cap"
-              data-price="69000"
-            >
-              <svg
-                class="icon"
-                width="24"
-                height="24"
-                aria-hidden="true"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.65"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              >
-                <path d="M12 21 3.6 12.4C-2.6 5.5 6.5-1.3 12 5.8c5.5-7.1 14.6-.3 8.4 6.6Z" />
-              </svg>
-            </button>
-          </article>
-          <article class="card" data-product="primefy-studio-tee">
-            <a href="./index.html?page=primefy-studio-tee" class="card-link">
-              <div class="card-image">
-                <img
-                  src="./assets/style-4.jpg"
-                  alt="Studio Box Tee"
-                  width="700"
-                  height="700"
-                  loading="lazy"
-                />
-              </div>
-              <h3>Studio Box Tee</h3>
-              <div class="price">₱790</div>
-            </a>
-            <button
-              type="button"
-              class="round wish js-only"
-              aria-label="Save Studio Box Tee"
-              aria-pressed="false"
-              data-wish="primefy-studio-tee"
-              data-title="Studio Box Tee"
-              data-image="./assets/style-4.jpg"
-              data-url="./index.html?page=primefy-studio-tee"
-              data-price="79000"
-            >
-              <svg
-                class="icon"
-                width="24"
-                height="24"
-                aria-hidden="true"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.65"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              >
-                <path d="M12 21 3.6 12.4C-2.6 5.5 6.5-1.3 12 5.8c5.5-7.1 14.6-.3 8.4 6.6Z" />
-              </svg>
-            </button>
-          </article>
-          <article class="card" data-product="primefy-loose-denim">
-            <a href="./index.html?page=primefy-loose-denim" class="card-link">
-              <div class="card-image">
-                <img
-                  src="./assets/style-5.jpg"
-                  alt="Loose Fit Jeans"
-                  width="700"
-                  height="700"
-                  loading="lazy"
-                />
-              </div>
-              <h3>Loose Fit Jeans</h3>
-              <div class="price">₱1,990</div>
-            </a>
-            <button
-              type="button"
-              class="round wish js-only"
-              aria-label="Save Loose Fit Jeans"
-              aria-pressed="false"
-              data-wish="primefy-loose-denim"
-              data-title="Loose Fit Jeans"
-              data-image="./assets/style-5.jpg"
-              data-url="./index.html?page=primefy-loose-denim"
-              data-price="199000"
-            >
-              <svg
-                class="icon"
-                width="24"
-                height="24"
-                aria-hidden="true"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.65"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              >
-                <path d="M12 21 3.6 12.4C-2.6 5.5 6.5-1.3 12 5.8c5.5-7.1 14.6-.3 8.4 6.6Z" />
-              </svg>
-            </button>
-          </article>
-          <article class="card" data-product="primefy-sling">
-            <a href="./index.html?page=primefy-sling" class="card-link">
-              <div class="card-image">
-                <img
-                  src="./assets/style-6.jpg"
-                  alt="Crescent Sling Bag"
-                  width="700"
-                  height="700"
-                  loading="lazy"
-                />
-              </div>
-              <h3>Crescent Sling Bag</h3>
-              <div class="price">₱990</div>
-            </a>
-            <button
-              type="button"
-              class="round wish js-only"
-              aria-label="Save Crescent Sling Bag"
-              aria-pressed="false"
-              data-wish="primefy-sling"
-              data-title="Crescent Sling Bag"
-              data-image="./assets/style-6.jpg"
-              data-url="./index.html?page=primefy-sling"
-              data-price="99000"
-            >
-              <svg
-                class="icon"
-                width="24"
-                height="24"
-                aria-hidden="true"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.65"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              >
-                <path d="M12 21 3.6 12.4C-2.6 5.5 6.5-1.3 12 5.8c5.5-7.1 14.6-.3 8.4 6.6Z" />
-              </svg>
-            </button>
-          </article>
-          <article class="card" data-product="primefy-race-crew">
-            <a href="./index.html?page=primefy-race-crew" class="card-link">
-              <div class="card-image">
-                <img
-                  src="./assets/style-7.jpg"
-                  alt="Speed Crewneck"
-                  width="700"
-                  height="700"
-                  loading="lazy"
-                />
-              </div>
-              <h3>Speed Crewneck</h3>
-              <div class="price">₱1,590</div>
-            </a>
-            <button
-              type="button"
-              class="round wish js-only"
-              aria-label="Save Speed Crewneck"
-              aria-pressed="false"
-              data-wish="primefy-race-crew"
-              data-title="Speed Crewneck"
-              data-image="./assets/style-7.jpg"
-              data-url="./index.html?page=primefy-race-crew"
-              data-price="159000"
-            >
-              <svg
-                class="icon"
-                width="24"
-                height="24"
-                aria-hidden="true"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.65"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              >
-                <path d="M12 21 3.6 12.4C-2.6 5.5 6.5-1.3 12 5.8c5.5-7.1 14.6-.3 8.4 6.6Z" />
-              </svg>
-            </button>
-          </article>
-        </div>
+        <div class="grid"></div>
       </section>
     </template>
-    <template data-page="bag"
-      ><section class="page pad cart-page">
+
+    <!-- Bag page -->
+    <template data-page="bag">
+      <section class="page pad cart-page">
         <h1>Shopping bag</h1>
         <div data-cart-content>
           <p>Your bag is empty.</p>
@@ -1071,8 +367,10 @@
         </div>
       </section>
     </template>
-    <template data-page="search"
-      ><section class="page pad catalog">
+
+    <!-- Search results -->
+    <template data-page="search">
+      <section class="page pad catalog">
         <h1>Search</h1>
         <form action="./index.html" method="get" class="search-form" role="search">
           <input type="hidden" name="type" value="product" />
@@ -1086,1675 +384,164 @@
             required
           />
           <button type="submit" class="round" aria-label="Submit search">
-            <svg
-              class="icon"
-              width="24"
-              height="24"
-              aria-hidden="true"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="1.65"
-              stroke-linecap="round"
-              stroke-linejoin="round"
-            >
-              <circle cx="10.6" cy="10.6" r="7.7" />
-              <path d="m16.5 16.5 5 5" />
+            <svg class="icon" width="24" height="24" aria-hidden="true" viewBox="0 0 24 24">
+              <circle cx="10.6" cy="10.6" r="7.7"></circle>
+              <path d="m16.5 16.5 5 5"></path>
             </svg>
           </button>
         </form>
 
-        <div data-results></div>
+        <div data-results>
+          <h2></h2>
+          <div class="grid"></div>
+        </div>
       </section>
     </template>
-    <template data-page="missing"
-      ><section class="page pad">
+
+    <template data-page="missing">
+      <section class="page pad">
         <h1>Page not found</h1>
         <p>The link may be out of date.</p>
         <a class="btn" href="./index.html?page=all">Shop all</a>
       </section>
     </template>
-    <template data-page="all/tops"
-      ><section class="page pad catalog">
-        <div class="between section-title">
-          <h1>Tops</h1>
-          <form method="get" action="./index.html" class="sort-form">
-            <label class="sort">
-              <select name="sort_by" aria-label="Sort products">
-                <option value="featured" selected>Featured</option>
-                <option value="price-ascending">Price, low to high</option>
-                <option value="price-descending">Price, high to low</option>
-                <option value="title-ascending">Name, A to Z</option>
-                <option value="title-descending">Name, Z to A</option></select
-              ><svg
-                class="icon"
-                width="24"
-                height="24"
-                aria-hidden="true"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.65"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              >
-                <path d="m6 9 6 6 6-6" />
-              </svg>
-            </label>
-            <noscript><button>Sort</button></noscript>
-          </form>
-        </div>
 
-        <div class="grid">
-          <article class="card" data-product="primefy-speed-tee">
-            <a href="./index.html?page=primefy-speed-tee" class="card-link">
-              <div class="card-image">
-                <img
-                  src="./assets/style-0.jpg"
-                  alt="Speed Logo Tee"
-                  width="700"
-                  height="700"
-                  loading="lazy"
+    <!-- Product details -->
+    <template data-page="product">
+      <section class="page pad detail">
+        <div class="gallery">
+          <div class="primary-photo">
+            <img data-main-photo alt="" width="1100" height="1100" loading="eager" />
+          </div>
+        </div>
+        <div class="product-info">
+          <a class="under" href="./index.html?page=all">Shop All</a>
+          <h1></h1>
+          <div class="price" data-price-label></div>
+          <form class="buy" autocomplete="off">
+            <fieldset>
+              <legend>Size</legend>
+              <div class="variants"></div>
+            </fieldset>
+
+            <div class="buy-row">
+              <div class="qty">
+                <button type="button" data-step="-1" aria-label="Decrease quantity">
+                  <svg class="icon" width="24" height="24" aria-hidden="true" viewBox="0 0 24 24">
+                    <path d="M5 12h14"></path>
+                  </svg>
+                </button>
+                <input
+                  name="quantity"
+                  type="number"
+                  min="1"
+                  value="1"
+                  aria-label="Quantity"
+                  required
+                  max="99"
                 />
-              </div>
-              <h3>Speed Logo Tee</h3>
-              <div class="price">₱890</div>
-            </a>
-            <button
-              type="button"
-              class="round wish js-only"
-              aria-label="Save Speed Logo Tee"
-              aria-pressed="false"
-              data-wish="primefy-speed-tee"
-              data-title="Speed Logo Tee"
-              data-image="./assets/style-0.jpg"
-              data-url="./index.html?page=primefy-speed-tee"
-              data-price="89000"
-            >
-              <svg
-                class="icon"
-                width="24"
-                height="24"
-                aria-hidden="true"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.65"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              >
-                <path d="M12 21 3.6 12.4C-2.6 5.5 6.5-1.3 12 5.8c5.5-7.1 14.6-.3 8.4 6.6Z" />
-              </svg>
-            </button>
-          </article>
-          <article class="card" data-product="primefy-campus-zip">
-            <a href="./index.html?page=primefy-campus-zip" class="card-link">
-              <div class="card-image">
-                <img
-                  src="./assets/style-1.jpg"
-                  alt="Campus Zip Hoodie"
-                  width="700"
-                  height="700"
-                  loading="lazy"
-                />
-              </div>
-              <h3>Campus Zip Hoodie</h3>
-              <div class="price">₱1,890</div>
-            </a>
-            <button
-              type="button"
-              class="round wish js-only"
-              aria-label="Save Campus Zip Hoodie"
-              aria-pressed="false"
-              data-wish="primefy-campus-zip"
-              data-title="Campus Zip Hoodie"
-              data-image="./assets/style-1.jpg"
-              data-url="./index.html?page=primefy-campus-zip"
-              data-price="189000"
-            >
-              <svg
-                class="icon"
-                width="24"
-                height="24"
-                aria-hidden="true"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.65"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              >
-                <path d="M12 21 3.6 12.4C-2.6 5.5 6.5-1.3 12 5.8c5.5-7.1 14.6-.3 8.4 6.6Z" />
-              </svg>
-            </button>
-          </article>
-          <article class="card" data-product="primefy-studio-tee">
-            <a href="./index.html?page=primefy-studio-tee" class="card-link">
-              <div class="card-image">
-                <img
-                  src="./assets/style-4.jpg"
-                  alt="Studio Box Tee"
-                  width="700"
-                  height="700"
-                  loading="lazy"
-                />
-              </div>
-              <h3>Studio Box Tee</h3>
-              <div class="price">₱790</div>
-            </a>
-            <button
-              type="button"
-              class="round wish js-only"
-              aria-label="Save Studio Box Tee"
-              aria-pressed="false"
-              data-wish="primefy-studio-tee"
-              data-title="Studio Box Tee"
-              data-image="./assets/style-4.jpg"
-              data-url="./index.html?page=primefy-studio-tee"
-              data-price="79000"
-            >
-              <svg
-                class="icon"
-                width="24"
-                height="24"
-                aria-hidden="true"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.65"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              >
-                <path d="M12 21 3.6 12.4C-2.6 5.5 6.5-1.3 12 5.8c5.5-7.1 14.6-.3 8.4 6.6Z" />
-              </svg>
-            </button>
-          </article>
-          <article class="card" data-product="primefy-race-crew">
-            <a href="./index.html?page=primefy-race-crew" class="card-link">
-              <div class="card-image">
-                <img
-                  src="./assets/style-7.jpg"
-                  alt="Speed Crewneck"
-                  width="700"
-                  height="700"
-                  loading="lazy"
-                />
-              </div>
-              <h3>Speed Crewneck</h3>
-              <div class="price">₱1,590</div>
-            </a>
-            <button
-              type="button"
-              class="round wish js-only"
-              aria-label="Save Speed Crewneck"
-              aria-pressed="false"
-              data-wish="primefy-race-crew"
-              data-title="Speed Crewneck"
-              data-image="./assets/style-7.jpg"
-              data-url="./index.html?page=primefy-race-crew"
-              data-price="159000"
-            >
-              <svg
-                class="icon"
-                width="24"
-                height="24"
-                aria-hidden="true"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.65"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              >
-                <path d="M12 21 3.6 12.4C-2.6 5.5 6.5-1.3 12 5.8c5.5-7.1 14.6-.3 8.4 6.6Z" />
-              </svg>
-            </button>
-          </article>
-        </div>
-      </section>
-    </template>
-    <template data-page="all/bottoms"
-      ><section class="page pad catalog">
-        <div class="between section-title">
-          <h1>Bottoms</h1>
-          <form method="get" action="./index.html" class="sort-form">
-            <label class="sort">
-              <select name="sort_by" aria-label="Sort products">
-                <option value="featured" selected>Featured</option>
-                <option value="price-ascending">Price, low to high</option>
-                <option value="price-descending">Price, high to low</option>
-                <option value="title-ascending">Name, A to Z</option>
-                <option value="title-descending">Name, Z to A</option></select
-              ><svg
-                class="icon"
-                width="24"
-                height="24"
-                aria-hidden="true"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.65"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              >
-                <path d="m6 9 6 6 6-6" />
-              </svg>
-            </label>
-            <noscript><button>Sort</button></noscript>
-          </form>
-        </div>
-
-        <div class="grid">
-          <article class="card" data-product="primefy-field-shorts">
-            <a href="./index.html?page=primefy-field-shorts" class="card-link">
-              <div class="card-image">
-                <img
-                  src="./assets/style-2.jpg"
-                  alt="Field Cargo Shorts"
-                  width="700"
-                  height="700"
-                  loading="lazy"
-                />
-              </div>
-              <h3>Field Cargo Shorts</h3>
-              <div class="price">₱1,390</div>
-            </a>
-            <button
-              type="button"
-              class="round wish js-only"
-              aria-label="Save Field Cargo Shorts"
-              aria-pressed="false"
-              data-wish="primefy-field-shorts"
-              data-title="Field Cargo Shorts"
-              data-image="./assets/style-2.jpg"
-              data-url="./index.html?page=primefy-field-shorts"
-              data-price="139000"
-            >
-              <svg
-                class="icon"
-                width="24"
-                height="24"
-                aria-hidden="true"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.65"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              >
-                <path d="M12 21 3.6 12.4C-2.6 5.5 6.5-1.3 12 5.8c5.5-7.1 14.6-.3 8.4 6.6Z" />
-              </svg>
-            </button>
-          </article>
-          <article class="card" data-product="primefy-loose-denim">
-            <a href="./index.html?page=primefy-loose-denim" class="card-link">
-              <div class="card-image">
-                <img
-                  src="./assets/style-5.jpg"
-                  alt="Loose Fit Jeans"
-                  width="700"
-                  height="700"
-                  loading="lazy"
-                />
-              </div>
-              <h3>Loose Fit Jeans</h3>
-              <div class="price">₱1,990</div>
-            </a>
-            <button
-              type="button"
-              class="round wish js-only"
-              aria-label="Save Loose Fit Jeans"
-              aria-pressed="false"
-              data-wish="primefy-loose-denim"
-              data-title="Loose Fit Jeans"
-              data-image="./assets/style-5.jpg"
-              data-url="./index.html?page=primefy-loose-denim"
-              data-price="199000"
-            >
-              <svg
-                class="icon"
-                width="24"
-                height="24"
-                aria-hidden="true"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.65"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              >
-                <path d="M12 21 3.6 12.4C-2.6 5.5 6.5-1.3 12 5.8c5.5-7.1 14.6-.3 8.4 6.6Z" />
-              </svg>
-            </button>
-          </article>
-        </div>
-      </section>
-    </template>
-    <template data-page="all/accessories"
-      ><section class="page pad catalog">
-        <div class="between section-title">
-          <h1>Accessories</h1>
-          <form method="get" action="./index.html" class="sort-form">
-            <label class="sort">
-              <select name="sort_by" aria-label="Sort products">
-                <option value="featured" selected>Featured</option>
-                <option value="price-ascending">Price, low to high</option>
-                <option value="price-descending">Price, high to low</option>
-                <option value="title-ascending">Name, A to Z</option>
-                <option value="title-descending">Name, Z to A</option></select
-              ><svg
-                class="icon"
-                width="24"
-                height="24"
-                aria-hidden="true"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.65"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              >
-                <path d="m6 9 6 6 6-6" />
-              </svg>
-            </label>
-            <noscript><button>Sort</button></noscript>
-          </form>
-        </div>
-
-        <div class="grid">
-          <article class="card" data-product="primefy-club-cap">
-            <a href="./index.html?page=primefy-club-cap" class="card-link">
-              <div class="card-image">
-                <img src="./assets/style-3.jpg" alt="Club Cap" width="700" height="700" loading="lazy" />
-              </div>
-              <h3>Club Cap</h3>
-              <div class="price">₱690</div>
-            </a>
-            <button
-              type="button"
-              class="round wish js-only"
-              aria-label="Save Club Cap"
-              aria-pressed="false"
-              data-wish="primefy-club-cap"
-              data-title="Club Cap"
-              data-image="./assets/style-3.jpg"
-              data-url="./index.html?page=primefy-club-cap"
-              data-price="69000"
-            >
-              <svg
-                class="icon"
-                width="24"
-                height="24"
-                aria-hidden="true"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.65"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              >
-                <path d="M12 21 3.6 12.4C-2.6 5.5 6.5-1.3 12 5.8c5.5-7.1 14.6-.3 8.4 6.6Z" />
-              </svg>
-            </button>
-          </article>
-          <article class="card" data-product="primefy-sling">
-            <a href="./index.html?page=primefy-sling" class="card-link">
-              <div class="card-image">
-                <img
-                  src="./assets/style-6.jpg"
-                  alt="Crescent Sling Bag"
-                  width="700"
-                  height="700"
-                  loading="lazy"
-                />
-              </div>
-              <h3>Crescent Sling Bag</h3>
-              <div class="price">₱990</div>
-            </a>
-            <button
-              type="button"
-              class="round wish js-only"
-              aria-label="Save Crescent Sling Bag"
-              aria-pressed="false"
-              data-wish="primefy-sling"
-              data-title="Crescent Sling Bag"
-              data-image="./assets/style-6.jpg"
-              data-url="./index.html?page=primefy-sling"
-              data-price="99000"
-            >
-              <svg
-                class="icon"
-                width="24"
-                height="24"
-                aria-hidden="true"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.65"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              >
-                <path d="M12 21 3.6 12.4C-2.6 5.5 6.5-1.3 12 5.8c5.5-7.1 14.6-.3 8.4 6.6Z" />
-              </svg>
-            </button>
-          </article>
-        </div>
-      </section>
-    </template>
-    <template data-page="primefy-speed-tee">
-      <section class="page pad detail">
-        <div class="gallery">
-          <div class="primary-photo">
-            <img
-              data-main-photo
-              alt="Speed Logo Tee"
-              src="./assets/style-0.jpg"
-              width="1100"
-              height="1100"
-              loading="eager"
-            />
-          </div>
-        </div>
-        <div class="product-info">
-          <a class="under" href="./index.html?page=all">Shop All</a>
-          <h1>Speed Logo Tee</h1>
-          <div class="price" data-price-label>₱890</div>
-          <form class="buy" autocomplete="off">
-            <fieldset>
-              <legend>Size</legend>
-              <div class="variants">
-                <label>
-                  <input type="radio" name="id" value="100" data-price="₱890" data-old="" checked required />
-                  <span>S</span>
-                </label>
-
-                <label>
-                  <input type="radio" name="id" value="101" data-price="₱890" data-old="" required />
-                  <span>M</span>
-                </label>
-
-                <label>
-                  <input type="radio" name="id" value="102" data-price="₱890" data-old="" required />
-                  <span>L</span>
-                </label>
-
-                <label>
-                  <input type="radio" name="id" value="103" data-price="₱890" data-old="" required />
-                  <span>XL</span>
-                </label>
-
-                <label>
-                  <input type="radio" name="id" value="104" data-price="₱890" data-old="" required />
-                  <span>XXL</span>
-                </label>
-              </div>
-            </fieldset>
-
-            <div class="buy-row">
-              <div class="qty">
-                <button type="button" data-step="-1" aria-label="Decrease quantity">
-                  <svg
-                    class="icon"
-                    width="24"
-                    height="24"
-                    aria-hidden="true"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="1.65"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                  >
-                    <path d="M5 12h14" />
-                  </svg>
-                </button>
-                <input name="quantity" type="number" min="1" value="1" aria-label="Quantity" required />
                 <button type="button" data-step="1" aria-label="Increase quantity">
-                  <svg
-                    class="icon"
-                    width="24"
-                    height="24"
-                    aria-hidden="true"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="1.65"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                  >
-                    <path d="M12 5v14M5 12h14" />
+                  <svg class="icon" width="24" height="24" aria-hidden="true" viewBox="0 0 24 24">
+                    <path d="M12 5v14M5 12h14"></path>
                   </svg>
                 </button>
               </div>
               <button type="submit" class="btn" name="add">Add to bag</button>
-              <button
-                type="button"
-                class="round wish js-only"
-                aria-label="Save Speed Logo Tee"
-                aria-pressed="false"
-                data-wish="primefy-speed-tee"
-                data-title="Speed Logo Tee"
-                data-image="./assets/style-0.jpg"
-                data-url="./index.html?page=primefy-speed-tee"
-                data-price="89000"
-              >
-                <svg
-                  class="icon"
-                  width="24"
-                  height="24"
-                  aria-hidden="true"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="1.65"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                >
-                  <path d="M12 21 3.6 12.4C-2.6 5.5 6.5-1.3 12 5.8c5.5-7.1 14.6-.3 8.4 6.6Z" />
+              <button type="button" class="round wish js-only" aria-pressed="false" data-wish>
+                <svg class="icon" width="24" height="24" aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M12 21 3.6 12.4C-2.6 5.5 6.5-1.3 12 5.8c5.5-7.1 14.6-.3 8.4 6.6Z"></path>
                 </svg>
               </button>
             </div>
             <div role="alert" class="error"></div>
           </form>
           <div class="prose description">
-            <p><strong>Washed Black</strong></p>
-            <p>
-              A wide drop shoulder and a broken-in black wash. The cream Primefy print runs across the chest,
-              with a heavy ribbed collar up top.
-            </p>
+            <p><strong data-color></strong></p>
+            <p data-description></p>
           </div>
         </div>
       </section>
     </template>
-    <template data-page="primefy-campus-zip">
-      <section class="page pad detail">
-        <div class="gallery">
-          <div class="primary-photo">
-            <img
-              data-main-photo
-              alt="Campus Zip Hoodie"
-              src="./assets/style-1.jpg"
-              width="1100"
-              height="1100"
-              loading="eager"
-            />
+
+    <!-- Reusable product card -->
+    <template id="product-card">
+      <article class="card" data-product>
+        <a class="card-link">
+          <div class="card-image">
+            <img alt="" width="700" height="700" loading="lazy" />
           </div>
-        </div>
-        <div class="product-info">
-          <a class="under" href="./index.html?page=all">Shop All</a>
-          <h1>Campus Zip Hoodie</h1>
-          <div class="price" data-price-label>₱1,890</div>
-          <form class="buy" autocomplete="off">
-            <fieldset>
-              <legend>Size</legend>
-              <div class="variants">
-                <label>
-                  <input
-                    type="radio"
-                    name="id"
-                    value="200"
-                    data-price="₱1,890"
-                    data-old=""
-                    checked
-                    required
-                  />
-                  <span>S</span>
-                </label>
+          <h3></h3>
+          <div class="price"></div>
+        </a>
+        <button type="button" class="round wish js-only" aria-pressed="false" data-wish>
+          <svg class="icon" width="24" height="24" aria-hidden="true" viewBox="0 0 24 24">
+            <path d="M12 21 3.6 12.4C-2.6 5.5 6.5-1.3 12 5.8c5.5-7.1 14.6-.3 8.4 6.6Z"></path>
+          </svg>
+        </button></article
+    ></template>
 
-                <label>
-                  <input type="radio" name="id" value="201" data-price="₱1,890" data-old="" required />
-                  <span>M</span>
-                </label>
-
-                <label>
-                  <input type="radio" name="id" value="202" data-price="₱1,890" data-old="" required />
-                  <span>L</span>
-                </label>
-
-                <label>
-                  <input type="radio" name="id" value="203" data-price="₱1,890" data-old="" required />
-                  <span>XL</span>
-                </label>
-
-                <label>
-                  <input type="radio" name="id" value="204" data-price="₱1,890" data-old="" required />
-                  <span>XXL</span>
-                </label>
-              </div>
-            </fieldset>
-
-            <div class="buy-row">
-              <div class="qty">
-                <button type="button" data-step="-1" aria-label="Decrease quantity">
-                  <svg
-                    class="icon"
-                    width="24"
-                    height="24"
-                    aria-hidden="true"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="1.65"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                  >
-                    <path d="M5 12h14" />
-                  </svg>
-                </button>
-                <input name="quantity" type="number" min="1" value="1" aria-label="Quantity" required />
-                <button type="button" data-step="1" aria-label="Increase quantity">
-                  <svg
-                    class="icon"
-                    width="24"
-                    height="24"
-                    aria-hidden="true"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="1.65"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                  >
-                    <path d="M12 5v14M5 12h14" />
-                  </svg>
-                </button>
-              </div>
-              <button type="submit" class="btn" name="add">Add to bag</button>
-              <button
-                type="button"
-                class="round wish js-only"
-                aria-label="Save Campus Zip Hoodie"
-                aria-pressed="false"
-                data-wish="primefy-campus-zip"
-                data-title="Campus Zip Hoodie"
-                data-image="./assets/style-1.jpg"
-                data-url="./index.html?page=primefy-campus-zip"
-                data-price="189000"
-              >
-                <svg
-                  class="icon"
-                  width="24"
-                  height="24"
-                  aria-hidden="true"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="1.65"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                >
-                  <path d="M12 21 3.6 12.4C-2.6 5.5 6.5-1.3 12 5.8c5.5-7.1 14.6-.3 8.4 6.6Z" />
-                </svg>
-              </button>
-            </div>
-            <div role="alert" class="error"></div>
-          </form>
-          <div class="prose description">
-            <p><strong>Heather Grey</strong></p>
-            <p>
-              A roomy zip-up with a split pouch pocket and a small embroidered wordmark. Wear it open over a
-              tee or zip it all the way up.
-            </p>
-          </div>
-        </div>
-      </section>
+    <template id="size-option">
+      <label><input type="radio" name="id" required /><span></span></label>
     </template>
-    <template data-page="primefy-field-shorts">
-      <section class="page pad detail">
-        <div class="gallery">
-          <div class="primary-photo">
-            <img
-              data-main-photo
-              alt="Field Cargo Shorts"
-              src="./assets/style-2.jpg"
-              width="1100"
-              height="1100"
-              loading="eager"
-            />
-          </div>
+
+    <!-- Shared rows for search suggestions and the wishlist -->
+    <template id="product-row">
+      <div class="line">
+        <a class="thumb" tabindex="-1" aria-hidden="true"><img alt="" /></a>
+        <div>
+          <a data-name></a>
+          <p data-price></p>
         </div>
-        <div class="product-info">
-          <a class="under" href="./index.html?page=all">Shop All</a>
-          <h1>Field Cargo Shorts</h1>
-          <div class="price" data-price-label>₱1,390</div>
-          <form class="buy" autocomplete="off">
-            <fieldset>
-              <legend>Size</legend>
-              <div class="variants">
-                <label>
-                  <input
-                    type="radio"
-                    name="id"
-                    value="300"
-                    data-price="₱1,390"
-                    data-old=""
-                    checked
-                    required
-                  />
-                  <span>S</span>
-                </label>
-
-                <label>
-                  <input type="radio" name="id" value="301" data-price="₱1,390" data-old="" required />
-                  <span>M</span>
-                </label>
-
-                <label>
-                  <input type="radio" name="id" value="302" data-price="₱1,390" data-old="" required />
-                  <span>L</span>
-                </label>
-
-                <label>
-                  <input type="radio" name="id" value="303" data-price="₱1,390" data-old="" required />
-                  <span>XL</span>
-                </label>
-
-                <label>
-                  <input type="radio" name="id" value="304" data-price="₱1,390" data-old="" required />
-                  <span>XXL</span>
-                </label>
-              </div>
-            </fieldset>
-
-            <div class="buy-row">
-              <div class="qty">
-                <button type="button" data-step="-1" aria-label="Decrease quantity">
-                  <svg
-                    class="icon"
-                    width="24"
-                    height="24"
-                    aria-hidden="true"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="1.65"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                  >
-                    <path d="M5 12h14" />
-                  </svg>
-                </button>
-                <input name="quantity" type="number" min="1" value="1" aria-label="Quantity" required />
-                <button type="button" data-step="1" aria-label="Increase quantity">
-                  <svg
-                    class="icon"
-                    width="24"
-                    height="24"
-                    aria-hidden="true"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="1.65"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                  >
-                    <path d="M12 5v14M5 12h14" />
-                  </svg>
-                </button>
-              </div>
-              <button type="submit" class="btn" name="add">Add to bag</button>
-              <button
-                type="button"
-                class="round wish js-only"
-                aria-label="Save Field Cargo Shorts"
-                aria-pressed="false"
-                data-wish="primefy-field-shorts"
-                data-title="Field Cargo Shorts"
-                data-image="./assets/style-2.jpg"
-                data-url="./index.html?page=primefy-field-shorts"
-                data-price="139000"
-              >
-                <svg
-                  class="icon"
-                  width="24"
-                  height="24"
-                  aria-hidden="true"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="1.65"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                >
-                  <path d="M12 21 3.6 12.4C-2.6 5.5 6.5-1.3 12 5.8c5.5-7.1 14.6-.3 8.4 6.6Z" />
-                </svg>
-              </button>
-            </div>
-            <div role="alert" class="error"></div>
-          </form>
-          <div class="prose description">
-            <p><strong>Olive</strong></p>
-            <p>
-              Wide through the leg with a knee-length cut. Two pleated cargo pockets sit low on the sides,
-              leaving extra room for your phone and keys.
-            </p>
-          </div>
-        </div>
-      </section>
+        <button type="button" class="under" data-unsave hidden="">Remove</button>
+      </div>
     </template>
-    <template data-page="primefy-club-cap">
-      <section class="page pad detail">
-        <div class="gallery">
-          <div class="primary-photo">
-            <img
-              data-main-photo
-              alt="Club Cap"
-              src="./assets/style-3.jpg"
-              width="1100"
-              height="1100"
-              loading="eager"
-            />
-          </div>
-        </div>
-        <div class="product-info">
-          <a class="under" href="./index.html?page=all">Shop All</a>
-          <h1>Club Cap</h1>
-          <div class="price" data-price-label>₱690</div>
-          <form class="buy" autocomplete="off">
-            <fieldset>
-              <legend>Size</legend>
-              <div class="variants">
-                <label>
-                  <input type="radio" name="id" value="400" data-price="₱690" data-old="" checked required />
-                  <span>One size</span>
-                </label>
-              </div>
-            </fieldset>
 
-            <div class="buy-row">
-              <div class="qty">
-                <button type="button" data-step="-1" aria-label="Decrease quantity">
-                  <svg
-                    class="icon"
-                    width="24"
-                    height="24"
-                    aria-hidden="true"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="1.65"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                  >
-                    <path d="M5 12h14" />
-                  </svg>
-                </button>
-                <input name="quantity" type="number" min="1" value="1" aria-label="Quantity" required />
-                <button type="button" data-step="1" aria-label="Increase quantity">
-                  <svg
-                    class="icon"
-                    width="24"
-                    height="24"
-                    aria-hidden="true"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="1.65"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                  >
-                    <path d="M12 5v14M5 12h14" />
-                  </svg>
-                </button>
-              </div>
-              <button type="submit" class="btn" name="add">Add to bag</button>
-              <button
-                type="button"
-                class="round wish js-only"
-                aria-label="Save Club Cap"
-                aria-pressed="false"
-                data-wish="primefy-club-cap"
-                data-title="Club Cap"
-                data-image="./assets/style-3.jpg"
-                data-url="./index.html?page=primefy-club-cap"
-                data-price="69000"
-              >
-                <svg
-                  class="icon"
-                  width="24"
-                  height="24"
-                  aria-hidden="true"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="1.65"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                >
-                  <path d="M12 21 3.6 12.4C-2.6 5.5 6.5-1.3 12 5.8c5.5-7.1 14.6-.3 8.4 6.6Z" />
-                </svg>
-              </button>
-            </div>
-            <div role="alert" class="error"></div>
-          </form>
-          <div class="prose description">
-            <p><strong>Navy</strong></p>
-            <p>
-              A washed six-panel cap with a curved brim. The cream P sits high on the crown, with an
-              adjustable strap at the back.
-            </p>
+    <!-- Bag quantity controls -->
+    <template id="bag-row">
+      <div class="line" data-row>
+        <a class="thumb" tabindex="-1" aria-hidden="true"><img alt="" /></a>
+        <div>
+          <a data-name></a>
+          <p data-size></p>
+          <div class="qty">
+            <button type="button" data-delta="-1">−</button>
+            <span data-quantity></span>
+            <button type="button" data-delta="1">+</button>
           </div>
         </div>
-      </section>
+        <div>
+          <span data-price></span>
+          <p><button type="button" class="under" data-delta="0">Remove</button></p>
+        </div>
+      </div>
     </template>
-    <template data-page="primefy-studio-tee">
-      <section class="page pad detail">
-        <div class="gallery">
-          <div class="primary-photo">
-            <img
-              data-main-photo
-              alt="Studio Box Tee"
-              src="./assets/style-4.jpg"
-              width="1100"
-              height="1100"
-              loading="eager"
-            />
-          </div>
-        </div>
-        <div class="product-info">
-          <a class="under" href="./index.html?page=all">Shop All</a>
-          <h1>Studio Box Tee</h1>
-          <div class="price" data-price-label>₱790</div>
-          <form class="buy" autocomplete="off">
-            <fieldset>
-              <legend>Size</legend>
-              <div class="variants">
-                <label>
-                  <input type="radio" name="id" value="500" data-price="₱790" data-old="" checked required />
-                  <span>S</span>
-                </label>
 
-                <label>
-                  <input type="radio" name="id" value="501" data-price="₱790" data-old="" required />
-                  <span>M</span>
-                </label>
-
-                <label>
-                  <input type="radio" name="id" value="502" data-price="₱790" data-old="" required />
-                  <span>L</span>
-                </label>
-
-                <label>
-                  <input type="radio" name="id" value="503" data-price="₱790" data-old="" required />
-                  <span>XL</span>
-                </label>
-
-                <label>
-                  <input type="radio" name="id" value="504" data-price="₱790" data-old="" required />
-                  <span>XXL</span>
-                </label>
-              </div>
-            </fieldset>
-
-            <div class="buy-row">
-              <div class="qty">
-                <button type="button" data-step="-1" aria-label="Decrease quantity">
-                  <svg
-                    class="icon"
-                    width="24"
-                    height="24"
-                    aria-hidden="true"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="1.65"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                  >
-                    <path d="M5 12h14" />
-                  </svg>
-                </button>
-                <input name="quantity" type="number" min="1" value="1" aria-label="Quantity" required />
-                <button type="button" data-step="1" aria-label="Increase quantity">
-                  <svg
-                    class="icon"
-                    width="24"
-                    height="24"
-                    aria-hidden="true"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="1.65"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                  >
-                    <path d="M12 5v14M5 12h14" />
-                  </svg>
-                </button>
-              </div>
-              <button type="submit" class="btn" name="add">Add to bag</button>
-              <button
-                type="button"
-                class="round wish js-only"
-                aria-label="Save Studio Box Tee"
-                aria-pressed="false"
-                data-wish="primefy-studio-tee"
-                data-title="Studio Box Tee"
-                data-image="./assets/style-4.jpg"
-                data-url="./index.html?page=primefy-studio-tee"
-                data-price="79000"
-              >
-                <svg
-                  class="icon"
-                  width="24"
-                  height="24"
-                  aria-hidden="true"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="1.65"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                >
-                  <path d="M12 21 3.6 12.4C-2.6 5.5 6.5-1.3 12 5.8c5.5-7.1 14.6-.3 8.4 6.6Z" />
-                </svg>
-              </button>
-            </div>
-            <div role="alert" class="error"></div>
-          </form>
-          <div class="prose description">
-            <p><strong>Bone</strong></p>
-            <p>
-              A boxy ivory tee with a small black Primefy mark. The wide sleeves sit just above the elbow.
-            </p>
-          </div>
-        </div>
-      </section>
+    <!-- Bag review and empty states -->
+    <template id="bag-review">
+      <div>
+        <div data-review-lines></div>
+        <p class="bag-review-total">
+          <strong>Subtotal &nbsp; <span data-total></span></strong>
+        </p>
+        <button class="btn" type="button" data-open="bag">Edit bag</button>
+        <p class="muted bag-review-note">Sample items only. This demo doesn’t take orders or payments.</p>
+      </div>
     </template>
-    <template data-page="primefy-loose-denim">
-      <section class="page pad detail">
-        <div class="gallery">
-          <div class="primary-photo">
-            <img
-              data-main-photo
-              alt="Loose Fit Jeans"
-              src="./assets/style-5.jpg"
-              width="1100"
-              height="1100"
-              loading="eager"
-            />
-          </div>
+    <template id="review-line">
+      <div class="line">
+        <img alt="" />
+        <div>
+          <span data-name></span>
+          <p data-size></p>
         </div>
-        <div class="product-info">
-          <a class="under" href="./index.html?page=all">Shop All</a>
-          <h1>Loose Fit Jeans</h1>
-          <div class="price" data-price-label>₱1,990</div>
-          <form class="buy" autocomplete="off">
-            <fieldset>
-              <legend>Size</legend>
-              <div class="variants">
-                <label>
-                  <input
-                    type="radio"
-                    name="id"
-                    value="600"
-                    data-price="₱1,990"
-                    data-old=""
-                    checked
-                    required
-                  />
-                  <span>28</span>
-                </label>
-
-                <label>
-                  <input type="radio" name="id" value="601" data-price="₱1,990" data-old="" required />
-                  <span>30</span>
-                </label>
-
-                <label>
-                  <input type="radio" name="id" value="602" data-price="₱1,990" data-old="" required />
-                  <span>32</span>
-                </label>
-
-                <label>
-                  <input type="radio" name="id" value="603" data-price="₱1,990" data-old="" required />
-                  <span>34</span>
-                </label>
-
-                <label>
-                  <input type="radio" name="id" value="604" data-price="₱1,990" data-old="" required />
-                  <span>36</span>
-                </label>
-              </div>
-            </fieldset>
-
-            <div class="buy-row">
-              <div class="qty">
-                <button type="button" data-step="-1" aria-label="Decrease quantity">
-                  <svg
-                    class="icon"
-                    width="24"
-                    height="24"
-                    aria-hidden="true"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="1.65"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                  >
-                    <path d="M5 12h14" />
-                  </svg>
-                </button>
-                <input name="quantity" type="number" min="1" value="1" aria-label="Quantity" required />
-                <button type="button" data-step="1" aria-label="Increase quantity">
-                  <svg
-                    class="icon"
-                    width="24"
-                    height="24"
-                    aria-hidden="true"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="1.65"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                  >
-                    <path d="M12 5v14M5 12h14" />
-                  </svg>
-                </button>
-              </div>
-              <button type="submit" class="btn" name="add">Add to bag</button>
-              <button
-                type="button"
-                class="round wish js-only"
-                aria-label="Save Loose Fit Jeans"
-                aria-pressed="false"
-                data-wish="primefy-loose-denim"
-                data-title="Loose Fit Jeans"
-                data-image="./assets/style-5.jpg"
-                data-url="./index.html?page=primefy-loose-denim"
-                data-price="199000"
-              >
-                <svg
-                  class="icon"
-                  width="24"
-                  height="24"
-                  aria-hidden="true"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="1.65"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                >
-                  <path d="M12 21 3.6 12.4C-2.6 5.5 6.5-1.3 12 5.8c5.5-7.1 14.6-.3 8.4 6.6Z" />
-                </svg>
-              </button>
-            </div>
-            <div role="alert" class="error"></div>
-          </form>
-          <div class="prose description">
-            <p><strong>Mid Blue</strong></p>
-            <p>
-              A faded blue wash with soft contrast along the seams. Cut loose from the hip down, with extra
-              length to stack over sneakers. Waist sizes are in inches.
-            </p>
-          </div>
-        </div>
-      </section>
+        <div data-price></div>
+      </div>
     </template>
-    <template data-page="primefy-sling">
-      <section class="page pad detail">
-        <div class="gallery">
-          <div class="primary-photo">
-            <img
-              data-main-photo
-              alt="Crescent Sling Bag"
-              src="./assets/style-6.jpg"
-              width="1100"
-              height="1100"
-              loading="eager"
-            />
-          </div>
-        </div>
-        <div class="product-info">
-          <a class="under" href="./index.html?page=all">Shop All</a>
-          <h1>Crescent Sling Bag</h1>
-          <div class="price" data-price-label>₱990</div>
-          <form class="buy" autocomplete="off">
-            <fieldset>
-              <legend>Size</legend>
-              <div class="variants">
-                <label>
-                  <input type="radio" name="id" value="700" data-price="₱990" data-old="" checked required />
-                  <span>One size</span>
-                </label>
-              </div>
-            </fieldset>
-
-            <div class="buy-row">
-              <div class="qty">
-                <button type="button" data-step="-1" aria-label="Decrease quantity">
-                  <svg
-                    class="icon"
-                    width="24"
-                    height="24"
-                    aria-hidden="true"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="1.65"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                  >
-                    <path d="M5 12h14" />
-                  </svg>
-                </button>
-                <input name="quantity" type="number" min="1" value="1" aria-label="Quantity" required />
-                <button type="button" data-step="1" aria-label="Increase quantity">
-                  <svg
-                    class="icon"
-                    width="24"
-                    height="24"
-                    aria-hidden="true"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="1.65"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                  >
-                    <path d="M12 5v14M5 12h14" />
-                  </svg>
-                </button>
-              </div>
-              <button type="submit" class="btn" name="add">Add to bag</button>
-              <button
-                type="button"
-                class="round wish js-only"
-                aria-label="Save Crescent Sling Bag"
-                aria-pressed="false"
-                data-wish="primefy-sling"
-                data-title="Crescent Sling Bag"
-                data-image="./assets/style-6.jpg"
-                data-url="./index.html?page=primefy-sling"
-                data-price="99000"
-              >
-                <svg
-                  class="icon"
-                  width="24"
-                  height="24"
-                  aria-hidden="true"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="1.65"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                >
-                  <path d="M12 21 3.6 12.4C-2.6 5.5 6.5-1.3 12 5.8c5.5-7.1 14.6-.3 8.4 6.6Z" />
-                </svg>
-              </button>
-            </div>
-            <div role="alert" class="error"></div>
-          </form>
-          <div class="prose description">
-            <p><strong>Black</strong></p>
-            <p>
-              A crescent shape that fits close to the body. Adjust the webbing strap for shoulder or crossbody
-              wear. The zip opens across the top.
-            </p>
-          </div>
-        </div>
-      </section>
+    <template id="empty-state">
+      <div class="empty">
+        <span data-message></span><br />
+        <a class="btn" href="./index.html?page=all">Shop all</a>
+      </div>
     </template>
-    <template data-page="primefy-race-crew">
-      <section class="page pad detail">
-        <div class="gallery">
-          <div class="primary-photo">
-            <img
-              data-main-photo
-              alt="Speed Crewneck"
-              src="./assets/style-7.jpg"
-              width="1100"
-              height="1100"
-              loading="eager"
-            />
-          </div>
-        </div>
-        <div class="product-info">
-          <a class="under" href="./index.html?page=all">Shop All</a>
-          <h1>Speed Crewneck</h1>
-          <div class="price" data-price-label>₱1,590</div>
-          <form class="buy" autocomplete="off">
-            <fieldset>
-              <legend>Size</legend>
-              <div class="variants">
-                <label>
-                  <input
-                    type="radio"
-                    name="id"
-                    value="800"
-                    data-price="₱1,590"
-                    data-old=""
-                    checked
-                    required
-                  />
-                  <span>S</span>
-                </label>
-
-                <label>
-                  <input type="radio" name="id" value="801" data-price="₱1,590" data-old="" required />
-                  <span>M</span>
-                </label>
-
-                <label>
-                  <input type="radio" name="id" value="802" data-price="₱1,590" data-old="" required />
-                  <span>L</span>
-                </label>
-
-                <label>
-                  <input type="radio" name="id" value="803" data-price="₱1,590" data-old="" required />
-                  <span>XL</span>
-                </label>
-
-                <label>
-                  <input type="radio" name="id" value="804" data-price="₱1,590" data-old="" required />
-                  <span>XXL</span>
-                </label>
-              </div>
-            </fieldset>
-
-            <div class="buy-row">
-              <div class="qty">
-                <button type="button" data-step="-1" aria-label="Decrease quantity">
-                  <svg
-                    class="icon"
-                    width="24"
-                    height="24"
-                    aria-hidden="true"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="1.65"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                  >
-                    <path d="M5 12h14" />
-                  </svg>
-                </button>
-                <input name="quantity" type="number" min="1" value="1" aria-label="Quantity" required />
-                <button type="button" data-step="1" aria-label="Increase quantity">
-                  <svg
-                    class="icon"
-                    width="24"
-                    height="24"
-                    aria-hidden="true"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="1.65"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                  >
-                    <path d="M12 5v14M5 12h14" />
-                  </svg>
-                </button>
-              </div>
-              <button type="submit" class="btn" name="add">Add to bag</button>
-              <button
-                type="button"
-                class="round wish js-only"
-                aria-label="Save Speed Crewneck"
-                aria-pressed="false"
-                data-wish="primefy-race-crew"
-                data-title="Speed Crewneck"
-                data-image="./assets/style-7.jpg"
-                data-url="./index.html?page=primefy-race-crew"
-                data-price="159000"
-              >
-                <svg
-                  class="icon"
-                  width="24"
-                  height="24"
-                  aria-hidden="true"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="1.65"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                >
-                  <path d="M12 21 3.6 12.4C-2.6 5.5 6.5-1.3 12 5.8c5.5-7.1 14.6-.3 8.4 6.6Z" />
-                </svg>
-              </button>
-            </div>
-            <div role="alert" class="error"></div>
-          </form>
-          <div class="prose description">
-            <p><strong>Brick Red</strong></p>
-            <p>
-              A faded brick red sweatshirt with raglan sleeves and our cream racing print. Ribbed cuffs and
-              hem hold the loose shape in place.
-            </p>
-          </div>
-        </div>
-      </section> </template
-    ><!-- Product data for search and the bag. Amounts are in centavos. -->
-    <script type="application/json" id="catalog">
-      [
-        {
-          "id": 1,
-          "title": "Speed Logo Tee",
-          "handle": "primefy-speed-tee",
-          "category": "Tops",
-          "url": "./index.html?page=primefy-speed-tee",
-          "color": "Washed Black",
-          "price": 89000,
-          "options": ["Size"],
-          "description": "\u003cp>\u003cstrong>Washed Black\u003c/strong>\u003c/p>\u003cp>A wide drop shoulder and a broken-in black wash. The cream Primefy print runs across the chest, with a heavy ribbed collar up top.\u003c/p>",
-          "available": true,
-          "variants": [
-            { "title": "S", "price": 89000, "id": 100, "available": true },
-            { "title": "M", "price": 89000, "id": 101, "available": true },
-            { "title": "L", "price": 89000, "id": 102, "available": true },
-            { "title": "XL", "price": 89000, "id": 103, "available": true },
-            { "title": "XXL", "price": 89000, "id": 104, "available": true }
-          ],
-          "selected_or_first_available_variant": {
-            "title": "S",
-            "price": 89000,
-            "id": 100,
-            "available": true
-          },
-          "images": [],
-          "image": "./assets/style-0.jpg",
-          "object_type": "product",
-          "has_only_default_variant": false
-        },
-        {
-          "id": 2,
-          "title": "Campus Zip Hoodie",
-          "handle": "primefy-campus-zip",
-          "category": "Tops",
-          "url": "./index.html?page=primefy-campus-zip",
-          "color": "Heather Grey",
-          "price": 189000,
-          "options": ["Size"],
-          "description": "\u003cp>\u003cstrong>Heather Grey\u003c/strong>\u003c/p>\u003cp>A roomy zip-up with a split pouch pocket and a small embroidered wordmark. Wear it open over a tee or zip it all the way up.\u003c/p>",
-          "available": true,
-          "variants": [
-            { "title": "S", "price": 189000, "id": 200, "available": true },
-            { "title": "M", "price": 189000, "id": 201, "available": true },
-            { "title": "L", "price": 189000, "id": 202, "available": true },
-            { "title": "XL", "price": 189000, "id": 203, "available": true },
-            { "title": "XXL", "price": 189000, "id": 204, "available": true }
-          ],
-          "selected_or_first_available_variant": {
-            "title": "S",
-            "price": 189000,
-            "id": 200,
-            "available": true
-          },
-          "images": [],
-          "image": "./assets/style-1.jpg",
-          "object_type": "product",
-          "has_only_default_variant": false
-        },
-        {
-          "id": 3,
-          "title": "Field Cargo Shorts",
-          "handle": "primefy-field-shorts",
-          "category": "Bottoms",
-          "url": "./index.html?page=primefy-field-shorts",
-          "color": "Olive",
-          "price": 139000,
-          "options": ["Size"],
-          "description": "\u003cp>\u003cstrong>Olive\u003c/strong>\u003c/p>\u003cp>Wide through the leg with a knee-length cut. Two pleated cargo pockets sit low on the sides, leaving extra room for your phone and keys.\u003c/p>",
-          "available": true,
-          "variants": [
-            { "title": "S", "price": 139000, "id": 300, "available": true },
-            { "title": "M", "price": 139000, "id": 301, "available": true },
-            { "title": "L", "price": 139000, "id": 302, "available": true },
-            { "title": "XL", "price": 139000, "id": 303, "available": true },
-            { "title": "XXL", "price": 139000, "id": 304, "available": true }
-          ],
-          "selected_or_first_available_variant": {
-            "title": "S",
-            "price": 139000,
-            "id": 300,
-            "available": true
-          },
-          "images": [],
-          "image": "./assets/style-2.jpg",
-          "object_type": "product",
-          "has_only_default_variant": false
-        },
-        {
-          "id": 4,
-          "title": "Club Cap",
-          "handle": "primefy-club-cap",
-          "category": "Accessories",
-          "url": "./index.html?page=primefy-club-cap",
-          "color": "Navy",
-          "price": 69000,
-          "options": ["Size"],
-          "description": "\u003cp>\u003cstrong>Navy\u003c/strong>\u003c/p>\u003cp>A washed six-panel cap with a curved brim. The cream P sits high on the crown, with an adjustable strap at the back.\u003c/p>",
-          "available": true,
-          "variants": [{ "title": "One size", "price": 69000, "id": 400, "available": true }],
-          "selected_or_first_available_variant": {
-            "title": "One size",
-            "price": 69000,
-            "id": 400,
-            "available": true
-          },
-          "images": [],
-          "image": "./assets/style-3.jpg",
-          "object_type": "product",
-          "has_only_default_variant": false
-        },
-        {
-          "id": 5,
-          "title": "Studio Box Tee",
-          "handle": "primefy-studio-tee",
-          "category": "Tops",
-          "url": "./index.html?page=primefy-studio-tee",
-          "color": "Bone",
-          "price": 79000,
-          "options": ["Size"],
-          "description": "\u003cp>\u003cstrong>Bone\u003c/strong>\u003c/p>\u003cp>A boxy ivory tee with a small black Primefy mark. The wide sleeves sit just above the elbow.\u003c/p>",
-          "available": true,
-          "variants": [
-            { "title": "S", "price": 79000, "id": 500, "available": true },
-            { "title": "M", "price": 79000, "id": 501, "available": true },
-            { "title": "L", "price": 79000, "id": 502, "available": true },
-            { "title": "XL", "price": 79000, "id": 503, "available": true },
-            { "title": "XXL", "price": 79000, "id": 504, "available": true }
-          ],
-          "selected_or_first_available_variant": {
-            "title": "S",
-            "price": 79000,
-            "id": 500,
-            "available": true
-          },
-          "images": [],
-          "image": "./assets/style-4.jpg",
-          "object_type": "product",
-          "has_only_default_variant": false
-        },
-        {
-          "id": 6,
-          "title": "Loose Fit Jeans",
-          "handle": "primefy-loose-denim",
-          "category": "Bottoms",
-          "url": "./index.html?page=primefy-loose-denim",
-          "color": "Mid Blue",
-          "price": 199000,
-          "options": ["Size"],
-          "description": "\u003cp>\u003cstrong>Mid Blue\u003c/strong>\u003c/p>\u003cp>A faded blue wash with soft contrast along the seams. Cut loose from the hip down, with extra length to stack over sneakers. Waist sizes are in inches.\u003c/p>",
-          "available": true,
-          "variants": [
-            { "title": "28", "price": 199000, "id": 600, "available": true },
-            { "title": "30", "price": 199000, "id": 601, "available": true },
-            { "title": "32", "price": 199000, "id": 602, "available": true },
-            { "title": "34", "price": 199000, "id": 603, "available": true },
-            { "title": "36", "price": 199000, "id": 604, "available": true }
-          ],
-          "selected_or_first_available_variant": {
-            "title": "28",
-            "price": 199000,
-            "id": 600,
-            "available": true
-          },
-          "images": [],
-          "image": "./assets/style-5.jpg",
-          "object_type": "product",
-          "has_only_default_variant": false
-        },
-        {
-          "id": 7,
-          "title": "Crescent Sling Bag",
-          "handle": "primefy-sling",
-          "category": "Accessories",
-          "url": "./index.html?page=primefy-sling",
-          "color": "Black",
-          "price": 99000,
-          "options": ["Size"],
-          "description": "\u003cp>\u003cstrong>Black\u003c/strong>\u003c/p>\u003cp>A crescent shape that fits close to the body. Adjust the webbing strap for shoulder or crossbody wear. The zip opens across the top.\u003c/p>",
-          "available": true,
-          "variants": [{ "title": "One size", "price": 99000, "id": 700, "available": true }],
-          "selected_or_first_available_variant": {
-            "title": "One size",
-            "price": 99000,
-            "id": 700,
-            "available": true
-          },
-          "images": [],
-          "image": "./assets/style-6.jpg",
-          "object_type": "product",
-          "has_only_default_variant": false
-        },
-        {
-          "id": 8,
-          "title": "Speed Crewneck",
-          "handle": "primefy-race-crew",
-          "category": "Tops",
-          "url": "./index.html?page=primefy-race-crew",
-          "color": "Brick Red",
-          "price": 159000,
-          "options": ["Size"],
-          "description": "\u003cp>\u003cstrong>Brick Red\u003c/strong>\u003c/p>\u003cp>A faded brick red sweatshirt with raglan sleeves and our cream racing print. Ribbed cuffs and hem hold the loose shape in place.\u003c/p>",
-          "available": true,
-          "variants": [
-            { "title": "S", "price": 159000, "id": 800, "available": true },
-            { "title": "M", "price": 159000, "id": 801, "available": true },
-            { "title": "L", "price": 159000, "id": 802, "available": true },
-            { "title": "XL", "price": 159000, "id": 803, "available": true },
-            { "title": "XXL", "price": 159000, "id": 804, "available": true }
-          ],
-          "selected_or_first_available_variant": {
-            "title": "S",
-            "price": 159000,
-            "id": 800,
-            "available": true
-          },
-          "images": [],
-          "image": "./assets/style-7.jpg",
-          "object_type": "product",
-          "has_only_default_variant": false
-        }
-      ]
-    </script>
   </body>
 </html>
